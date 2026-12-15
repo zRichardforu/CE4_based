@@ -11,7 +11,7 @@ class MainWindow(QMainWindow):
 
         self.setWindowTitle("График термопары")
         self.setGeometry(100, 100, 800, 600)
-        # Создаем главный виджет и layout
+        # Создаем главный виджет и layout(последовательность и расположение кнопок)
         central_widget = QWidget()
         self.setCentralWidget(central_widget)
         main_layout = QVBoxLayout(central_widget)

@@ -2,6 +2,7 @@ import time
 from pymodbus.client import ModbusTcpClient
 import struct
 import config
+import random
 
 def read_modbus_value():
     """Чтение значения из устройства по Modbus TCP"""
@@ -29,7 +30,8 @@ def simulate_device(server):
     # Чтение данных с реального устройства по Modbus
     while True:
         try:
-            value = read_modbus_value()
+            value = random.randint(1,5)
+            #value = read_modbus_value()
             if value is not None:
                 server.update_value(value)
             else:
