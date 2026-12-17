@@ -1,6 +1,8 @@
 import DB
 from PyQt5 import QtWidgets
 from matplotlib.ticker import FixedLocator
+from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
+from matplotlib.figure import Figure
 
 def update_plot(name):
         try:

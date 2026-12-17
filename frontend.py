@@ -46,7 +46,7 @@ class MainWindow(QMainWindow):
         self.update_interval = 1000
 
         # Загружаем данные при старте
-        backend.update_plot(self)
+        backend.update_plot(self.plot_widget)
 
 
 class PlotWidget(QWidget):
